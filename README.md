@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ryan Lewis
 
-<!--
-**rslewis18/rslewis18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst and founder of **Backend Brilliance**, building growth automation for service businesses, expanding statewide and across the US.
 
-Here are some ideas to get you started:
+## What I do
+- Data analysis and BI: SQL, DAX, Excel, dashboards
+- AI automation: voice agents, lead capture, follow-up systems
+- Google Business Profile and local visibility systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+- T. Rowe Price, Accenture Federal Services, Wells Fargo
+- MS Data Analytics, UMGC · BS MIS, WVU
+- Based in Weirton, WV · Remote
+
+## Links
+- Portfolio: https://ryan-lewis-portfolio.rslewis18.workers.dev/
+- LinkedIn: https://www.linkedin.com/in/ry-lewis111/
